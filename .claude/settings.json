@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cargo check:*)",
+      "Bash(cargo test:*)",
+      "Bash(grep:*)",
+      "Bash(find:*)",
+      "Bash(rg:*)",
+      "Bash(ls:*)",
+      "Bash(cat:*)",
+      "Bash(realpath:*)",
+      "Bash(rustup:*)",
+      "Bash(bun scripts/daemon-keeper.sh:*)",
+      "Bash(bun scripts/rust-lsp-daemon.js:*)",
+      "Bash(bun scripts/lsp-client.js:*)",
+      "Bash(bun:*)",
+      "Bash(./scripts/lsp-help.sh:*)",
+      "Bash(./scripts/lsp-session.sh:*)",
+      "Bash(./scripts/lsp-start.sh:*)",
+      "Bash(./scripts/lsp-client.sh:*)",
+      "Bash(./scripts/test-lsp-setup.sh:*)"
+    ],
+    "deny": [
+      "Bash(cd:*)"
+    ]
+  }
+}
